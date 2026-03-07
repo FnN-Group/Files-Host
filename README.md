@@ -22,7 +22,7 @@ All mod files `.pak`, `.sig`, `.utoc`, and `.ucas` have been compressed into `.z
 <details>
 <summary><strong>Season 6</strong></summary>
 <ul>
-  <li><strong>6.xx:</strong> BoysALiar, FPS, LegendarySpaz, Grapammo</li>
+  <li><strong>6.xx:</strong> BoysALiar, FPS, LegendarySpaz, Grapammo, MCWorld</li>
 </ul>
 </details>
 
@@ -36,7 +36,7 @@ All mod files `.pak`, `.sig`, `.utoc`, and `.ucas` have been compressed into `.z
 <details>
 <summary><strong>Season 8</strong></summary>
 <ul>
-  <li><strong>8.51:</strong> Blaze weapons, Burlone, MuriloFlux, SkibidiEraFN, ChaosAgent, Dub, Skully</li>
+  <li><strong>8.51:</strong> Blaze weapons, Blaze_851, Burlone, MuriloFlux, SkibidiEraFN, ChaosAgent, Dub, Skully</li>
 </ul>
 </details>
 
@@ -50,7 +50,7 @@ All mod files `.pak`, `.sig`, `.utoc`, and `.ucas` have been compressed into `.z
 <details>
 <summary><strong>Season 10</strong></summary>
 <ul>
-  <li><strong>10.40:</strong> BestSkinMenu, InfiniteBatman, Sentinel</li>
+  <li><strong>10.40:</strong> BestSkinMenu, InfiniteBatman, Sentinel, SkinMenu</li>
 </ul>
 </details>
 
@@ -64,14 +64,14 @@ All mod files `.pak`, `.sig`, `.utoc`, and `.ucas` have been compressed into `.z
 <details>
 <summary><strong>Season 12</strong></summary>
 <ul>
-  <li><strong>12.41:</strong> Banjo, Chrono, Ember, Onyx</li>
+  <li><strong>12.41:</strong> Banjo, Chrono, Ember, Onyx, Stellar, TozoPak</li>
 </ul>
 </details>
 
 <details>
 <summary><strong>Season 27</strong></summary>
 <ul>
-  <li><strong>27.11:</strong> GavGuns, Slomo</li>
+  <li><strong>27.11:</strong> GavGuns, Slomo, OnlyUp, Tilted_ZW</li>
 </ul>
 </details>
 
@@ -79,6 +79,7 @@ All mod files `.pak`, `.sig`, `.utoc`, and `.ucas` have been compressed into `.z
 <summary><strong>Uncategorized</strong></summary>
 <ul>
   <li>Various uncategorized IDs, weapons, and cosmetics</li>
+  <li>First_Person_Custom_Pak, FncsAxe</li>
 </ul>
 </details>
 
