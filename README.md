@@ -36,7 +36,7 @@ All mod files `.pak`, `.sig`, `.utoc`, and `.ucas` have been compressed into `.z
 <details>
 <summary><strong>Season 8</strong></summary>
 <ul>
-  <li><strong>8.51:</strong> Blaze weapons, Blaze_851, Burlone, MuriloFlux, SkibidiEraFN, ChaosAgent, Dub, Skully, blurrBooster (multi-part), BubbleBuilds, Retrac (multi-part), Swappers, TheDub</li>
+  <li><strong>8.51:</strong> Blaze weapons, Blaze_851, Burlone, MuriloFlux, SkibidiEraFN, ChaosAgent, Dub, Skully, BubbleBuilds, Swappers, TheDub</li>
 </ul>
 </details>
 
@@ -64,7 +64,7 @@ All mod files `.pak`, `.sig`, `.utoc`, and `.ucas` have been compressed into `.z
 <details>
 <summary><strong>Season 12</strong></summary>
 <ul>
-  <li><strong>12.41:</strong> Banjo, Chrono, Ember, Onyx, Stellar (multi-part), TozoPak (multi-part)</li>
+  <li><strong>12.41:</strong> Banjo, Chrono, Ember, Onyx</li>
 </ul>
 </details>
 
