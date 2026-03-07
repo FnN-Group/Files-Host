@@ -1,9 +1,29 @@
-# Files-Host
-Our files for our private server hosted on github for downloaders and other shit
+# 🌌 Files-Host
+Welcome to the official file archive for our private server! Hosted on GitHub for easy access, downloading, and sharing. 
 
-## Hosted OG FN Mods (Main1)
+Here you'll find an organized collection of our custom OG FN mods, UI replacements, custom maps, and more.
 
-All mod files `.pak`, `.sig`, `.utoc`, and `.ucas` have been compressed into `.zip` files and categorized into their respective seasons and versions.
+---
+
+## 🛠️ How to Install Mods (Paks)
+If you're new to using custom Fortnite mods, here is a quick guide on how to get them working in-game:
+
+1. **Download & Extract:** Download the `.zip` file for the mod you want from the lists below and extract it using Windows Explorer, WinRAR, or 7-Zip.
+2. **Locate your Game Folder:** Navigate to the specific Fortnite game build folder you are modding (e.g., your Chapter 1 Season 8 folder).
+3. **Go to the Paks Directory:** Open the `FortniteGame\Content\Paks` directory.
+4. **Drop them in:** Drag and drop all extracted files directly into the `Paks` folder.
+5. **Launch:** Boot up your game through your backend/launcher. The game will read the custom files automatically!
+
+## 📖 What are these files?
+* **`.pak` (Pakchunk):** The main Unreal Engine archive containing the custom 3D models, textures, sounds, or code.
+* **`.sig` (Signature File):** A bypass signature. The core game checks for this—without it, the game might reject your `.pak` and crash on startup. Always drag this in with the pak!
+* **`.utoc` & `.ucas` (IO Store):** In newer game versions (like Season 27+), the engine uses these files to stream massive game data efficiently. If a mod folder includes them, they are mandatory for the `.pak` to work!
+
+---
+
+## 📂 Hosted OG FN Mods (Main1)
+
+All mod files have been cleanly compressed into `.zip` files and categorized into their respective seasons and versions.
 
 <details>
 <summary><strong>Season 4</strong></summary>
