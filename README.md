@@ -29,14 +29,14 @@ All mod files `.pak`, `.sig`, `.utoc`, and `.ucas` have been compressed into `.z
 <details>
 <summary><strong>Season 7</strong></summary>
 <ul>
-  <li><strong>7.40:</strong> Backrooms</li>
+  <li><strong>7.40:</strong> Backrooms, BubbleBuilds, EraSkins</li>
 </ul>
 </details>
 
 <details>
 <summary><strong>Season 8</strong></summary>
 <ul>
-  <li><strong>8.51:</strong> Blaze weapons, Blaze_851, Burlone, MuriloFlux, SkibidiEraFN, ChaosAgent, Dub, Skully</li>
+  <li><strong>8.51:</strong> Blaze weapons, Blaze_851, Burlone, MuriloFlux, SkibidiEraFN, ChaosAgent, Dub, Skully, blurrBooster (multi-part), BubbleBuilds, Retrac (multi-part), Swappers, TheDub</li>
 </ul>
 </details>
 
@@ -50,7 +50,7 @@ All mod files `.pak`, `.sig`, `.utoc`, and `.ucas` have been compressed into `.z
 <details>
 <summary><strong>Season 10</strong></summary>
 <ul>
-  <li><strong>10.40:</strong> BestSkinMenu, InfiniteBatman, Sentinel, SkinMenu</li>
+  <li><strong>10.40:</strong> BestSkinMenu, InfiniteBatman, Sentinel, SkinMenu, BubbleBuilds, MammothPistol, NoBloom, SkyScarGrapple</li>
 </ul>
 </details>
 
@@ -64,7 +64,14 @@ All mod files `.pak`, `.sig`, `.utoc`, and `.ucas` have been compressed into `.z
 <details>
 <summary><strong>Season 12</strong></summary>
 <ul>
-  <li><strong>12.41:</strong> Banjo, Chrono, Ember, Onyx, Stellar, TozoPak</li>
+  <li><strong>12.41:</strong> Banjo, Chrono, Ember, Onyx, Stellar (multi-part), TozoPak (multi-part)</li>
+</ul>
+</details>
+
+<details>
+<summary><strong>Season 14</strong></summary>
+<ul>
+  <li><strong>14.30:</strong> MythicStarkAR</li>
 </ul>
 </details>
 
