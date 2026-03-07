@@ -11,13 +11,15 @@ If you're new to using custom Fortnite mods, here is a quick guide on how to get
 1. **Download & Extract:** Download the `.zip` file for the mod you want from the lists below and extract it using Windows Explorer, WinRAR, or 7-Zip.
 2. **Locate your Game Folder:** Navigate to the specific Fortnite game build folder you are modding (e.g., your Chapter 1 Season 8 folder).
 3. **Go to the Paks Directory:** Open the `FortniteGame\Content\Paks` directory.
-4. **Drop them in:** Drag and drop all extracted files directly into the `Paks` folder.
-5. **Launch:** Boot up your game through your backend/launcher. The game will read the custom files automatically!
+4. **Drop them in:** Drag and drop the `.pak`, `.sig`, `.utoc`, and `.ucas` files directly into the `Paks` folder.
+5. **Patched Executable (If applicable):** If your download includes a patched `.exe` file (such as `FortniteClient-Win64-Shipping.exe` in some Season 27 mods), move it to your `FortniteGame\Binaries\Win64` folder and overwrite the original file. *(We highly recommend backing up your original .exe first!)*
+6. **Launch:** Boot up your game through your backend/launcher. The game will read the custom files automatically!
 
 ## 📖 What are these files?
 * **`.pak` (Pakchunk):** The main Unreal Engine archive containing the custom 3D models, textures, sounds, or code.
 * **`.sig` (Signature File):** A bypass signature. The core game checks for this—without it, the game might reject your `.pak` and crash on startup. Always drag this in with the pak!
 * **`.utoc` & `.ucas` (IO Store):** In newer game versions (like Season 27+), the engine uses these files to stream massive game data efficiently. If a mod folder includes them, they are mandatory for the `.pak` to work!
+* **Patched `.exe` (Game Client):** Some comprehensive mods (especially Chapter 4/Season 27+ mods like Tilted and OnlyUp) require a modified game client to bypass strict memory/pak checks that later Fortnite versions introduced.
 
 ---
 
